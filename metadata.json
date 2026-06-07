@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Fundación Selva Pacífico",
+  "description": "Sitio web institucional de la Fundación Selva Pacífico, transformando el tejido social y comunitario en el Pacífico colombiano.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
